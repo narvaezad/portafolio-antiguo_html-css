@@ -1,0 +1,192 @@
+
+<!-- Aqui agregue los metadatos de la pagina para mejorar el SEO y configuracion
+ de la pagina -->
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hoja de vida</title>
+    <meta name="description" content="Hoja de vida de Andres Narvaez en la que se muestra
+    su experiencia laboral, su formación académica y sus habilidades técnicas.">  
+    <link rel="stylesheet" href="styles.css">  
+</head>
+
+
+<!-- Aqui se encuentra toda la informacion del contenido de la pagina -->
+<body>
+    <header id="inicio">
+         
+         <img src="assets/Foto_Andres.jpg" alt="Foto de Andres Narvaez">
+         <h1>Andres Narvaez - Software Developer</h1> 
+         <p> Bienvenido a la hoja de vida de Andres Narvaez, aqui encontraras informacion sobre
+          su experiencia laboral, formación académica y habilidades técnicas.</p>
+
+         <nav aria-label="Navegacion Principal">
+            <ul>
+                <li><a href="#perfil">Perfil</a></li>
+                <li><a href="#formacion">Formacion Academica</a></li>
+                <li><a href="#habilidades">Habilidades Tecnicas</a></li>
+            </ul>
+
+            <!-- Aqui cree un enlace externo a mi pagina web -->
+            <p>Universidad promotora:
+               <a href="https://www.cuc.edu.co/la-universidad" 
+               target="_blank" rel="noopener noreferrer">Toca aqui</a> 
+            </p>
+         </nav>
+         
+    </header>
+
+
+    <main id="contenido-principal">
+
+        <section id="perfil" aria-labelledby="perfil-titulo">
+            <h2 id="perfil-titulo">Perfil</h2>
+
+            <article id="perfil-articulo1">
+                Desarrollador web con experiencia en Python, lenguaje en el que he trabajado en distintos proyectos 
+                y en el que tengo un <strong>sólido dominio</strong>. Además, cuento con conocimientos en <em>HTML, CSS y JavaScript</em> 
+                para la creación de sitios web estructurados, atractivos y funcionales. Me destaco por mi capacidad para 
+                resolver problemas, escribir código limpio y organizado, y aprender nuevas tecnologías con rapidez.
+            </article>
+
+            <article id="perfil-articulo2"> 
+                Mi objetivo es seguir creciendo profesionalmente en el campo del desarrollo web, contribuyendo a 
+                proyectos innovadores y desafiantes, y colaborando con equipos de trabajo dinámicos.
+            </article>   
+        </section>
+
+        <hr>
+
+        <section id="formacion" aria-labelledby="formacion-titulo">
+            <h2 id="formacion-titulo">Formacion Academica</h2>
+            <h3 id="formacion-subtitulo">Proyectos trabajados</h3>
+
+            <article id="formacion-articulo1">
+                Desarrolle una página web personal utilizando <em>HTML, CSS y JavaScript</em>, aplicando estructura semántica, 
+                diseño responsivo y navegación interna mediante anclas. Implementé buenas prácticas de accesibilidad 
+                con el uso de atributos ARIA y organización modular del contenido.
+            </article>
+            <br>
+            <article id="formacion-articulo2">
+                Desarrolle una aplicación en <em>Python</em> que simula una cuenta bancaria mediante programación orientada
+                a objetos. Implementé métodos para depósito, retiro, consulta de saldo y validación de fondos, 
+                integrando control de errores y manejo estructurado de la lógica del negocio.
+            </article>
+            <br>
+
+            <aside id="formacion-aside_tabla">
+                <table border="1">
+                    <caption><strong>Estudios adicionales</strong></caption>
+                    <thead>
+                        <tr>
+                            <th>Aprendizaje</th>
+                            <th>Donde</th>
+                            <th>Año</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Certificación fundamentos en redes</td>
+                            <td>Cisco</td>
+                            <td>2025</td>
+                        </tr>
+    
+                        <tr>
+                            <td>Curso de ingles</td>
+                            <td>Universidad de el atlantico</td>
+                            <td>2025-2026</td>
+                        </tr>
+
+                        <tr>
+                            <td>Certificacion fundamentos en hardware</td>
+                            <td>Cisco</td>
+                            <td>2025</td>
+                        </tr>
+                        <tr>
+                            <td>Estudio autonomo en ciberseguridad</td>
+                            <td>Youtube, Google</td>
+                            <td>2025-2026</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </aside>    
+        </section>
+
+        <hr>
+
+        <section id="habilidades" aria-labelledby="habilidades-titulo">
+            <h2 id="habilidades-titulo">Habilidades Tecnicas</h2>
+            <article id="habilidades-articulo1">
+                <ul id="habilidades-lista1">
+                    <li>Lenguajes de Programacion: Python avanzado</li>        
+                    <li>Bases de Datos: MySQL</li>
+                    <li>Control de Versiones: Git y GitHub</li>
+                    <li>Desarrollo Web: HTML, CSS, JavaScript</li>
+                </ul>
+            </article>
+        </section>
+    </main>
+
+    <hr>
+
+    <footer id="pie-de-pagina">
+
+        <section id="formulario" aria-labelledby="formulario-titulo">
+            <h3 id="formulario-titulo">Formulario de Contacto</h3>
+            <form>
+                <fieldset>
+                    <legend>Envianos un mensaje</legend>
+                    <br>
+
+                    <label for="nombre">Nombre:</label>
+                    <input type="text" 
+                           id="nombre" 
+                           name="nombre" 
+                           required minlength="3"><br><br>
+
+                    <label for="email">Correo Electronico:</label>
+                    <input type="email" 
+                           id="email" 
+                           name="email" 
+                           required minlength="5"><br><br>
+
+                    <label for="asunto">Asunto:</label>
+                    <select id="asunto" name="asunto" required>
+                        <option value="">Selecciona un asunto</option>
+                        <option value="consulta">Propuesta laboral</option>
+                        <option value="sugerencia">Colaboracion</option>
+                        <option value="otro">Otro</option>
+                    </select><br><br>
+    
+                    <label for="mensaje">Mensaje:</label><br>
+                    <textarea id="mensaje" 
+                              name="mensaje" 
+                              rows="4" 
+                              cols="50" 
+                              required minlength="10"></textarea><br><br>
+
+                    <button type="submit">Enviar</button> 
+                </fieldset>   
+            </form>        
+
+        <section id="contacto" aria-labelledby="contacto-titulo">
+            <h3 id="contacto-titulo">Contacto</h3>
+            <p>Correo Electronico: adnarvaezp@hotmail.com</p>
+            <p>Telefono: +57 333 2510632</p>
+            <p>Github: <a href="https://github.com/narvaezad" target="_blank" 
+             rel="noopener noreferrer">Aqui</a></p>
+            <p>Linkedin: <a href="https://www.linkedin.com/in/narvaezad" target="_blank" 
+             rel="noopener noreferrer">Aqui</a></p>
+        </section>
+        <br>
+        <hr>
+
+        <p>&copy; 2026 Andres Narvaez. Todos los derechos reservados.</p>
+        <p>Barranquilla, Colombia</p>
+    </footer>
+
+</body>
+</html>
